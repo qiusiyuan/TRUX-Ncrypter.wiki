@@ -9,4 +9,4 @@
 $XDG_CONFIG_HOME or ~/.config on Linux
 ~/Library/Application Support on macOS
 ```
-+ `appName`
++`appName`
