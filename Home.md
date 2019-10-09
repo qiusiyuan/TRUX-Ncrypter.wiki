@@ -16,6 +16,11 @@ To run a dev version:
 ```
 npm run file-start
 ```
+if doesn't work, use
+```
+npm run react-build
+electron . 
+```
 
 To build:
 ```
