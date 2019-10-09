@@ -12,4 +12,13 @@ Offline version is using `desk` branch.
 
 Offline version is using IPC provided by electron api to communicate between renderer process(react) and main process(electron main). This way, no server will be started and it keeps the credential of the app.
 
+To run a dev version:
+```
+npm run file-start
+```
+
+To build:
+```
+npm run build
+```
 
